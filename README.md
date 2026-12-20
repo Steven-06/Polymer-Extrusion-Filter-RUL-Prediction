@@ -274,11 +274,7 @@ See `app/schemas.py` for the request and response schemas.
 ## Repository structure
 
 ```text
-polymer-extrusion-filter-rul/
-│
-├── app/
-│   ├── main.py
-│   └── schemas.py
+Polymer-Extrusion-Filter-RUL-Prediction/
 │
 ├── Data/
 │   ├── Raw/
@@ -315,18 +311,27 @@ polymer-extrusion-filter-rul/
 │   ├── 08_selective_processing.ipynb
 │   └── 09_model_evaluation_and_comparison.ipynb
 │
-├── docs/
-│   └── Polymer_Extrusion_Filter_RUL_Presentation.pptx
+├── Project Documents and Supporting Visuals/
+│   ├── Visuals/
+│   ├── Dataset Documentation.pdf
+│   └── Polymer_Extrusion_Filter_RUL Presentation.pptx
+│
+├── app/
+│   ├── main.py
+│   └── schemas.py
+│
+├── data_loader.py
+│
+├── preprocessing.py
 │
 └── README.md
 ```
-
 
 ### Proposed online selection approach
 
 The following diagram illustrates a proposed threshold-and-budget-aware policy for live data. It is a future-work concept and was **not implemented or evaluated** in this project. Each incoming window would be assessed using predicted benefit, then checked against the remaining HF budget.
 
-<img width="808" height="2016" alt="proposed-online-selection" src="https://github.com/user-attachments/assets/10853a4b-abde-4c9a-aebd-602d82535927" />
+<img width="808" height="2016" alt="proposed-online-selection" src="https://github.com/user-attachments/assets/2c13e040-79b8-4f30-9c9b-a2123e5a87ae" />
 
 Potential next steps include:
 
