@@ -64,6 +64,7 @@ The dataset should be obtained from its original source. Check the dataset's ter
 The diagram below summarizes the complete pipeline, from the raw dataset and preprocessing through LF and HF model development, benefit-selector training, and the final prediction system.
 
 <img width="1105" height="2048" alt="overall-project-workflow" src="https://github.com/user-attachments/assets/9584908b-b7cb-4a0f-a283-3390020cdab0" />
+
 ### 1. Data verification and preprocessing
 
 The raw LF parameters, HF current signals, and run labels were loaded and checked across all 60 experiments. The preprocessing workflow inspected data types, missing values, timestamp ordering, sampling intervals, duplicate timestamps, and sensor values.
